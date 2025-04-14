@@ -12,7 +12,7 @@ In de onderstaande tabel heb ik de belangrijkste problemen toegelicht op basis v
 | Veel externe scripts (3rd party)       | Externe scripts zoals Google Tag Manager en Google Analytics zorgen voor extra netwerkverkeer en belasten de browser, wat leidt tot langere laadtijden. |
 | Late en zware JavaScript-bestanden     | Belangrijke JavaScript-bestanden zoals `main.js` worden pas rond de 18 seconden geladen, wat de Time to Interactive vertraagt en de gebruiker langer laat wachten op een werkende pagina. |
 
-## Conclusie
+### Conclusie
 De Waterfall chart bevestigt de bevindingen uit zowel de Lighthouse-test als de PageSpeed-test. De problemen die tijdens deze tests inzichtelijk werden gebracht, komen duidelijk naar voren in de Waterfall chart.
 
 ## Waterfall view
