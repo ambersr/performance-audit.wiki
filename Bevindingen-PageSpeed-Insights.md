@@ -21,5 +21,6 @@
 - Lightspeed heeft een hogere score doordat het beter geoptimaliseerd is op het gebied van JavaScript-uitvoering en afbeeldingsoptimalisatie, ondanks een slechtere LCP en grotere netwerkpayload.
 - PageSpeed presteert beter op LCP (snellere laadtijd van de grootste content) en heeft een kleinere netwerkpayload, wat de prestaties in die gebieden verbetert.
 
-Algemene conclusie:
+**Algemene conclusie:**
+<br>
 Lightspeed en PageSpeed geven vergelijkbare scores, maar de verschillen komen vooral door hoe ze meten. Lightspeed scoort vaak iets hoger doordat het beter omgaat met JavaScript- en afbeeldingsoptimalisatie. PageSpeed laat juist betere resultaten zien op het gebied van LCP en netwerkgrootte, maar krijgt een lagere score door lange taken op de hoofdthread en onbenutte code.
