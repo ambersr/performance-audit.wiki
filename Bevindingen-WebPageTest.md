@@ -8,7 +8,7 @@ In de onderstaande tabel heb ik de belangrijkste problemen toegelicht op basis v
 
 | **Probleem**                            | **Verklaring** |
 |----------------------------------------|----------------|
-| Lange laadtijd van banner-afbeeldingen | De banner-afbeeldingen op de homepage laden traag en vallen onder het LCP-element. Dit beïnvloedt de Largest Contentful Paint negatief, zoals bevestigd door Lighthouse en PageSpeed. |
+| Lange laadtijd van banner-afbeeldingen | De banner afbeeldingen op de homepage laden traag en vallen onder het LCP-element. Dit beïnvloedt de Largest Contentful Paint negatief, zoals bevestigd door Lighthouse en PageSpeed. |
 | Veel externe scripts (3rd party)       | Externe scripts zoals Google Tag Manager en Google Analytics zorgen voor extra netwerkverkeer en belasten de browser, wat leidt tot langere laadtijden. |
 | Late en zware JavaScript-bestanden     | Belangrijke JavaScript-bestanden zoals `main.js` worden pas rond de 18 seconden geladen, wat de Time to Interactive vertraagt en de gebruiker langer laat wachten op een werkende pagina. |
 
