@@ -6,7 +6,7 @@ Website die getest wordt: https://www.broese.nl/
 
 ## Mobile test
 
-Resultaat: score: 58
+Resultaat: score: 53
 
 ### Diagnostics
 
@@ -54,8 +54,7 @@ Resultaat: score: 58
 | Bevat een <meta name="viewport">-tag met width of initial-scale | Zorg voor een goede viewport-instelling voor mobiele apparaten.       |
 | Pagina heeft herstel van Back-Forward Cache niet voorkomen     | Zorg ervoor dat pagina's snel worden hersteld bij navigeren met de "back" of "forward" knop. |
 
-
-<img width="1469" alt="image" src="https://github.com/user-attachments/assets/fd60b96d-a758-490c-bf12-538ffd8591ea" />
+<img width="1470" alt="image" src="https://github.com/user-attachments/assets/595c706f-518a-4099-83d7-7468ebf2d6d2" />
 
 ## Desktop test
 
@@ -69,4 +68,6 @@ Resultaat: score: 81
 - De laadtijd van het grootste visuele element is veel langer op mobiel 
 - Op mobiel worden er meer elementen gebruikt waardoor de DOM te vol zit.
 - Zowel als op desktop als op mobiel zijn de afbeeldingen te groot (boven 250kb de grootste zelfs 1.1mb)
+
+
 
