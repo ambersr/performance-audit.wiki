@@ -1,8 +1,6 @@
 # Lighthouse test
 
-Broese, boekenwinkel in Utrecht ga ik testen op toegankelijkheid.
-
-Website die getest wordt: https://www.broese.nl/
+De website van Broese ga ik aan de hand van de Lighthouse Test testen op performance, laadtijd van de website. De bevindingen geef ik hieronder overzichtelijk weer.
 
 ## Mobile test
 
