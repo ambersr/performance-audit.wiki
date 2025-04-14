@@ -60,8 +60,8 @@ Resultaat: score: 53
 
 Resultaat: score: 65
 
-<img width="1470" alt="image" src="https://github.com/user-attachments/assets/8ccdf3d1-eacb-4201-82c9-915ab6e9a06f" />
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/62865847-44e2-439b-8abf-c4e7ec0fd1f1" />
+<img width="1469" alt="image" src="https://github.com/user-attachments/assets/c862cf04-ac2d-463f-ba91-890bcff092ee" />
+<img width="738" alt="image" src="https://github.com/user-attachments/assets/46c0f270-7cc1-44c0-8f3f-95de5bce71e6" />
 
 ## Conclusie
 
