@@ -6,6 +6,8 @@ De website van Broese ga ik aan de hand van de Lighthouse Test testen op perform
 
 Resultaat: score: 53
 
+<img width="1470" alt="image" src="https://github.com/user-attachments/assets/595c706f-518a-4099-83d7-7468ebf2d6d2" />
+
 ### Diagnostics
 
 **Geanalyseerde problemen:**
@@ -51,8 +53,6 @@ Resultaat: score: 53
 | Afbeeldingselementen hebben expliciete width en height         | Geef afbeeldingen duidelijke afmetingen om te voorkomen dat ze de lay-out verstoren. |
 | Bevat een <meta name="viewport">-tag met width of initial-scale | Zorg voor een goede viewport-instelling voor mobiele apparaten.       |
 | Pagina heeft herstel van Back-Forward Cache niet voorkomen     | Zorg ervoor dat pagina's snel worden hersteld bij navigeren met de "back" of "forward" knop. |
-
-<img width="1470" alt="image" src="https://github.com/user-attachments/assets/595c706f-518a-4099-83d7-7468ebf2d6d2" />
 
 ## Desktop test
 
