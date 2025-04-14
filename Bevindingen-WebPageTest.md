@@ -1,8 +1,8 @@
 # WebPageTest
 
-In de waterfall view is overzichtelijk weergegeven hoe en wanneer welke bron (HTML, JS, CSS etc..) wordt ingeladen op de website. Op deze manier heb ik kunnen analyseren waar mogelijke oorzaken liggen voor een langere laadtijd van de website. 
+In de waterfall view wordt op een overzichtelijke manier weergegeven hoe en wanneer verschillende bronnen (zoals HTML, JS, CSS, etc.) worden ingeladen op de website. Door deze weergave heb ik de website van Broese kunnen analyseren en mogelijke oorzaken voor de langere laadtijd geïdentificeerd.
 
-In het tabel hieronder heb ik de belangrijkste problemen eruit gehaald verklaard aan de hand van de waterfall chart (zie afbeelding onder het tabel).
+In de onderstaande tabel heb ik de belangrijkste problemen toegelicht op basis van de analyse uit de waterfall chart (zie afbeelding onder de tabel).
 
 ### Prestatieproblemen volgens Waterfall-analyse
 
