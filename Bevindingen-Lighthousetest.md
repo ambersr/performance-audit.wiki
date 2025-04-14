@@ -65,9 +65,9 @@ Resultaat: score: 65
 
 ## Conclusie
 
-- De laadtijd van het grootste visuele element is veel langer op mobiel 
-- Op mobiel worden er meer elementen gebruikt waardoor de DOM te vol zit.
-- Zowel als op desktop als op mobiel zijn de afbeeldingen te groot (boven 250kb de grootste zelfs 1.1mb)
+- De laadtijd van het grootste visuele element (LCP) is beduidend langer op mobiel.
+- Op mobiel wordt de DOM met te veel elementen geladen wat de prestaties belemmert.
+- Zowel op desktop als mobiel zijn de afbeeldingen te groot, met bestandsgroottes boven de 250 KB en zelfs 1.1 MB voor de banner (slider) afbeeldingen.
 
 
 
