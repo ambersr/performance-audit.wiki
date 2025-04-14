@@ -1,6 +1,6 @@
 # PageSpeed Insights
 
-Ook met PageSpeed heb ik de website van Broese geanalyseerd op laattijd. Hieronder de resultaten op mobiel en desktop. In het tabel 
+Ook met PageSpeed heb ik de website van Broese geanalyseerd op laattijd. Hieronder de resultaten op mobiel en desktop. In het tabel geef overzichtelijk de verschillen weer tussen de resultaten van een LightSpeed en Pagespeed test met uiteindelijk een conclusie.
 
 ## Mobile
 
