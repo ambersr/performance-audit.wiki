@@ -17,7 +17,7 @@ Belangrijkste problemen:
 
 <img width="1470" alt="image" src="https://github.com/user-attachments/assets/c5e59684-4ec8-462d-bd5d-d5d09d108005" />
 
-## Mobile test
+## Desktop test
 
 Resultaat: score: 97
 
